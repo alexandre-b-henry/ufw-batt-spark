@@ -1,0 +1,8 @@
+# ufw-batt-spark (alexandre-b-henry) local ignores
+*.bak
+.idea/
+.env.*.local
+Thumbs.db
+build/
+*.tar.gz
+.env
