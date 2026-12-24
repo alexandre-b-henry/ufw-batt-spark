@@ -1,0 +1,1 @@
+Streams gzipped ufw and battery telemetry logs in constant memory to render a minimal ASCII bar chart on stdout.
